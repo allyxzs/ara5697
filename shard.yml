@@ -1,0 +1,10 @@
+name: ara5697
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Emergency Kit & Family Plan Chronicler — emergency kit & family plan chronicler with timeline, milestones, notes and retrospective (ARA 5697, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5697:
+    main: src/main.cr
